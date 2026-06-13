@@ -1,0 +1,6 @@
+{
+  "name": "Syndic Hub",
+  "description": "Solution moderne de gestion de syndic de copropriété pour les résidences actives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
